@@ -1,0 +1,64 @@
+{
+  "epoch": 1,
+  "threshold": 0.6,
+  "weights_sha256": "5068f03fdb6ac54b55ad3a290af5ae47181d6754b748f31476f6744b00a9a210",
+  "audited_labels_sha256": "1dc55c7c2cb1083e9f3244d2dd8267ebea6050f537fefd7c68c459362f3db3ea",
+  "overall": {
+    "images": 36,
+    "absolute_error_sum": 18,
+    "mae": 0.5,
+    "exact_count": 26,
+    "exact_count_rate": 0.7222222222222222,
+    "slot_accuracy": 0.8796296296296297,
+    "false_positive_slots": 17,
+    "false_negative_slots": 9,
+    "refill_tp": 30,
+    "refill_fp": 2,
+    "refill_fn": 0,
+    "refill_tn": 4
+  },
+  "by_source": {
+    "test-01": {
+      "images": 12,
+      "absolute_error_sum": 0,
+      "mae": 0.0,
+      "exact_count": 12,
+      "exact_count_rate": 1.0,
+      "slot_accuracy": 1.0,
+      "false_positive_slots": 0,
+      "false_negative_slots": 0,
+      "refill_tp": 10,
+      "refill_fp": 0,
+      "refill_fn": 0,
+      "refill_tn": 2
+    },
+    "test-02": {
+      "images": 12,
+      "absolute_error_sum": 0,
+      "mae": 0.0,
+      "exact_count": 12,
+      "exact_count_rate": 1.0,
+      "slot_accuracy": 1.0,
+      "false_positive_slots": 0,
+      "false_negative_slots": 0,
+      "refill_tp": 10,
+      "refill_fp": 0,
+      "refill_fn": 0,
+      "refill_tn": 2
+    },
+    "test-03": {
+      "images": 12,
+      "absolute_error_sum": 18,
+      "mae": 1.5,
+      "exact_count": 2,
+      "exact_count_rate": 0.16666666666666666,
+      "slot_accuracy": 0.6388888888888888,
+      "false_positive_slots": 17,
+      "false_negative_slots": 9,
+      "refill_tp": 10,
+      "refill_fp": 2,
+      "refill_fn": 0,
+      "refill_tn": 0
+    }
+  }
+}

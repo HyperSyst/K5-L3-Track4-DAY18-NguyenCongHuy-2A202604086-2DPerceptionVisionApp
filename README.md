@@ -2,6 +2,12 @@
 
 **K5 · L3 · Track 4 · Day 18.** Làm cá nhân hoặc theo nhóm. Thời lượng trên lớp là 2 giờ.
 
+## Bài làm · Khay 6 xu
+
+App kiểm kê khay 2 × 3, đếm số xu và báo số cần bổ sung. Xem [báo cáo và lệnh chạy](REPORT.md), [demo khay thiếu](docs/demo/02-khay-co-vet-mon.png) và [kết quả đo test](docs/test-metrics.txt).
+
+## Đề bài
+
 Tự chuẩn bị một bộ dữ liệu, train hoặc fine-tune mô hình trên bộ đó, rồi làm app dùng mô hình để đếm, cảnh báo hoặc hỗ trợ một quyết định. Xem [checkpoint](CHECKPOINTS.md), [quy định](RULES.md), [cách nộp](SUBMISSION.md) và [rubric](RUBRIC.md).
 
 Bạn chọn chủ đề, công cụ và mục tiêu chất lượng cho app. Rubric chấm cách làm, cách đo và khả năng chạy lại.

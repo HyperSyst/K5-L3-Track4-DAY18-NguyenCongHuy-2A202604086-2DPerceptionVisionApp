@@ -1,0 +1,43 @@
+{
+  "device": "CPU",
+  "torch": "2.13.0+cpu",
+  "seconds": 23.19,
+  "train_images": 576,
+  "parameters": 1633,
+  "epochs": 8,
+  "learning_rate": 0.003,
+  "batch_size": 96,
+  "selected": {
+    "epoch": 1,
+    "threshold": 0.6,
+    "seed": 1842,
+    "weights_sha256": "5068f03fdb6ac54b55ad3a290af5ae47181d6754b748f31476f6744b00a9a210",
+    "images": 120,
+    "absolute_error_sum": 0,
+    "mae": 0.0,
+    "exact_count": 120,
+    "exact_count_rate": 1.0,
+    "slot_accuracy": 1.0,
+    "false_positive_slots": 0,
+    "false_negative_slots": 0,
+    "refill_tp": 103,
+    "refill_fp": 0,
+    "refill_fn": 0,
+    "refill_tn": 17
+  },
+  "contrast_baseline_val": {
+    "threshold": 0.035,
+    "images": 120,
+    "absolute_error_sum": 0,
+    "mae": 0.0,
+    "exact_count": 120,
+    "exact_count_rate": 1.0,
+    "slot_accuracy": 1.0,
+    "false_positive_slots": 0,
+    "false_negative_slots": 0,
+    "refill_tp": 103,
+    "refill_fp": 0,
+    "refill_fn": 0,
+    "refill_tn": 17
+  }
+}
